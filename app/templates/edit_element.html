@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Add_Element - My Website</title>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+    
+    
+  <div class="element-elem-519">
+    <form method="post">
+      {% csrf_token %}
+      <p class="element-elem-521">Item Title</p>
+      <input type="text" class="element-elem-522" name="title" value = {{item.title}}>
+      <textarea name="description" id="" class="element-elem-522">{{item.description}}</textarea>
+      <button type="submit">Add Item</button>
+  </form>
+  </div>
+</body>
+</html>

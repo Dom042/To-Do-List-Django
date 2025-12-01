@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home - My Website</title>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+   
+      <div class="element-elem-443">
+    <header class="element-elem-445">
+      <h1 class="element-elem-446">TO_DO LIST APP</h1>
+      <div class="element-elem-449">
+        <a class="element-elem-450" href="{% url "add_items" %}">Add Element</a>
+        <a class="element-elem-451" href="#">delete all elelements</a>
+      </div>
+    </header>
+    <section class="element-elem-452">
+      
+      {% for item  in items %}
+      
+      <div class="element-elem-460">
+        <ul class="element-elem-461">
+          <li>{{ item.title }}</li>
+        </ul>
+        <div class="element-elem-463">
+          <a class="element-elem-492" href="{% url "edit_item" item.id %}">edit</a>
+          <a class="element-elem-493" href="#">delete</a>
+        </div>
+      </div>
+      {% endfor %}
+      
+    </section>
+  </div>
+</body>
+</html>
