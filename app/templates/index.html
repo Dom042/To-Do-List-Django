@@ -26,7 +26,7 @@
         </ul>
         <div class="element-elem-463">
           <a class="element-elem-492" href="{% url "edit_item" item.id %}">edit</a>
-          <a class="element-elem-493" href="#">delete</a>
+          <a class="element-elem-493" href="{% url 'delete_item' item.id %}">delete</a>
         </div>
       </div>
       {% endfor %}

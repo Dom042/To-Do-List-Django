@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>TO DO LIST APP</title>
+</head>
+<body>
+
+<h1>TO_DO LIST APP</h1>
+
+<a href="{% url 'add_item' %}">Add Element</a>
+<a href="{% url 'delete_all' %}" style="margin-left: 30px;">delete all elements</a>
+
+<ul>
+    {% for item in items %}
+        <li>
+            {{ item.name }}
+
+            <a href="{% url 'edit_item' item.id %}">edit</a>
+            <a href="{% url 'delete_item' item.id %}">delete</a>
+        </li>
+    {% endfor %}
+</ul>
+
+</body>
+</html>
